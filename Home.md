@@ -49,7 +49,9 @@ This file contains configuration properties common to all the clusters. Edit the
 `vim $REDEYE/cluster_new/config.py`  
 
 
-This file will contain configuration specific to your redshift console. Change the credentials to point to your cluster. You should provide username and password that can access the redshift system tables.  
+This file will contain configuration specific to your redshift console. Change the credentials to point to your cluster. You should provide username and password that can access the redshift system tables.
+
+  
 `cp $REDEYE/cluster_dir/start_monitoring.py $REDEYE/cluster_new/`  
 `python $REDEYE/cluster_new/start_monitoring.py`  
 
